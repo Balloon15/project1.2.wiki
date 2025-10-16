@@ -2,6 +2,7 @@
 ## Навигация: 
 * [Генерация идей](https://github.com/internationalprogramming/project/wiki/Генерация-Идей)
 * [Оценка идей](https://github.com/internationalprogramming/project/wiki/Оценка-Идей)
+* [Модель жизненного цикла](https://github.com/internationalprogramming/project/wiki/Модель-жизненного-цикла)
 ## Участники: 
 * [Газизуллина Дина](https://github.com/Dina260404)
 * [Меньшенин Александр](https://github.com/H1t6trigger)
