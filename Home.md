@@ -3,7 +3,8 @@
 * [Генерация идей](https://github.com/internationalprogramming/project/wiki/Генерация-Идей)
 * [Оценка идей](https://github.com/internationalprogramming/project/wiki/Оценка-Идей)
 * [Модель жизненного цикла](https://github.com/Balloon15/project1.2/wiki/Модель-жизненного-цикла)
-* [Команда и Разработка](https://github.com/Balloon15/project1.2/wiki/Команда-и-Разработка)
+* [Команда](https://github.com/Balloon15/project1.2/wiki/Команда)
+* [Разработка](https://github.com/Balloon15/project1.2/wiki/Разработка)
 ## Участники: 
 * [Газизуллина Дина](https://github.com/Dina260404)
 * [Меньшенин Александр](https://github.com/H1t6trigger)
