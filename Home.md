@@ -5,6 +5,7 @@
 * [Модель жизненного цикла](https://github.com/Balloon15/project1.2/wiki/Модель-жизненного-цикла)
 * [Команда](https://github.com/Balloon15/project1.2/wiki/Команда)
 * [Разработка](https://github.com/Balloon15/project1.2/wiki/Разработка)
+* [Функциональные требования](https://github.com/Balloon15/project1.2/wikiФункциональные-требования)
 ## Участники: 
 * [Газизуллина Дина](https://github.com/Dina260404)
 * [Меньшенин Александр](https://github.com/H1t6trigger)
