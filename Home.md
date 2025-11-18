@@ -7,6 +7,7 @@
 * [Разработка](https://github.com/Balloon15/project1.2/wiki/Разработка)
 * [Функциональные требования](https://github.com/Balloon15/project1.2/wiki/Функциональные-требования)
 * [Нефункциональные требования](https://github.com/Balloon15/project1.2/wiki/Нефункциональные-требования)
+* [Архитектура](https://github.com/Balloon15/project1.2/wiki/Архитектура)
 ## Участники: 
 * [Газизуллина Дина](https://github.com/Dina260404)
 * [Меньшенин Александр](https://github.com/H1t6trigger)
